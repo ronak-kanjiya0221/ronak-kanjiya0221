@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Rahul Chauhan</h1>
+<h1 align="center">Hi 👋, I'm Ronak Kanjiya</h1>
 
-<h3 align="center">BCA Student | Aspiring Cybersecurity Professional</h3>
+<h3 align="center">BSc.IT Student | Aspiring Cybersecurity Professional</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rahulbchauhan16&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Currently pursuing BCA
+- 🎓 Currently pursuing BSc.IT
 - 🔐 Interested in Cybersecurity and Information Security
 - 💻 Interested in programming and problem solving
 - 🌐 Learning Web Technologies and Web Security
