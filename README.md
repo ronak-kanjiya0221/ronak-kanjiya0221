@@ -73,12 +73,16 @@
 
 ## 🚀 Projects
 
-### 🌐 Web Development Projects
+### 🖥️ Superkicks — Shoe & Streetwear E-Commerce Website
+A responsive e-commerce storefront for sneakers and streetwear, featuring product browsing, a shopping cart, checkout flow, and order management.
 
-Building projects using HTML and CSS while learning about web technologies and security.
+**Tech Stack:** HTML • CSS • Bootstrap • JavaScript
+
+🌐 [Live Demo](https://ronak-kanjiya0221.github.io/Website/index3_o.html)
+
+---
 
 ### 🔐 Cybersecurity Projects
-
 Coming soon...
 
 ---
@@ -88,6 +92,16 @@ Coming soon...
 <p align="left">
   <img src="https://skillicons.dev/icons?i=c,java,html,css,mysql,git,github" />
 </p>
+
+---
+
+## 📊 GitHub Stats
+
+![Ronak's GitHub stats](https://github-readme-stats.vercel.app/api?username=ronak-kanjiya0221&show_icons=true&theme=radical&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ronak-kanjiya0221&layout=compact&theme=radical&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=ronak-kanjiya0221&theme=radical&hide_border=true)
 
 ---
 
