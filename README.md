@@ -96,10 +96,11 @@ Coming soon...
 ---
 
 ## 📊 GitHub Stats
+<p align="center">
+  ![Ronak's GitHub Stats](https://ghstats.dev/api/card?username=ronak-kanjiya0221&theme=radical&show_icons=true&hide_border=true)  
+</p>
 
-![Ronak's GitHub Stats](https://ghstats.dev/api/card?username=ronak-kanjiya0221&theme=radical&show_icons=true&hide_border=true)
 
-![Top Languages](https://ghstats.dev/api/card?username=ronak-kanjiya0221&type=languages&theme=radical&hide_border=true)
 
 ---
 
