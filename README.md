@@ -97,11 +97,9 @@ Coming soon...
 
 ## 📊 GitHub Stats
 
-![Ronak's GitHub stats](https://github-readme-stats.vercel.app/api?username=ronak-kanjiya0221&show_icons=true&theme=radical&hide_border=true)
+![Ronak's GitHub Stats](https://ghstats.dev/api/card?username=ronak-kanjiya0221&theme=radical&show_icons=true&hide_border=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ronak-kanjiya0221&layout=compact&theme=radical&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=ronak-kanjiya0221&theme=radical&hide_border=true)
+![Top Languages](https://ghstats.dev/api/card?username=ronak-kanjiya0221&type=languages&theme=radical&hide_border=true)
 
 ---
 
