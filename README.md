@@ -1,16 +1,96 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Rahul Chauhan</h1>
 
-<!--
-**ronak-kanjiya0221/ronak-kanjiya0221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">BCA Student | Aspiring Cybersecurity Professional</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rahulbchauhan16&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Currently pursuing BCA
+- 🔐 Interested in Cybersecurity and Information Security
+- 💻 Interested in programming and problem solving
+- 🌐 Learning Web Technologies and Web Security
+- 🗄️ Working with SQL and databases
+- 🧠 Interested in understanding how systems and applications work
+- 🚀 Focused on building practical projects and improving my technical skills
+
+---
+
+## 🛠️ Skills
+
+### 💻 Programming Languages
+
+- C
+- Java
+- SQL
+
+### 🌐 Web Development
+
+- HTML
+- CSS
+
+### 🔐 Cybersecurity Interests
+
+- Web Security
+- Network Security
+- Application Security
+- Database Security
+- Cybersecurity Fundamentals
+
+### 🔧 Tools
+
+- Git
+- GitHub
+
+---
+
+## 📚 Currently Learning
+
+- 🔐 Cybersecurity Fundamentals
+- 🌐 Web Security
+- 🛡️ Network Security
+- 🗄️ Database Security
+- 🐧 Linux
+- 🔎 Security Tools and Techniques
+
+---
+
+## 🚀 Goals
+
+- 🔐 Build a strong foundation in Cybersecurity
+- 💻 Improve my programming and problem-solving skills
+- 🌐 Learn Web Application Security
+- 🛡️ Understand Network and System Security
+- 🚀 Build practical cybersecurity projects
+- 🌍 Contribute to open-source projects
+- 👨‍💻 Become a skilled Cybersecurity Professional
+
+---
+
+## 🚀 Projects
+
+### 🌐 Web Development Projects
+
+Building projects using HTML and CSS while learning about web technologies and security.
+
+### 🔐 Cybersecurity Projects
+
+Coming soon...
+
+---
+
+## 🧰 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,java,html,css,mysql,git,github" />
+</p>
+
+---
+
+## ⭐ Thanks for visiting my profile!
+
+Feel free to explore my repositories and projects.
